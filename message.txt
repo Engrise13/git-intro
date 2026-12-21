@@ -1,10 +1,1 @@
-message from main branch
-bad evil message
-feature-greeting
-fixed now everything is good
-yay
-
-conflict pending
-
-it will be broken again because evil
-feature-branch
+change bad
