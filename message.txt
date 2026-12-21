@@ -1,7 +1,5 @@
-<<<<<<< HEAD
 message from main branch
-=======
 bad evil message
->>>>>>> feature-greeting
+feature-greeting
 fixed now everything is good
 yay
